@@ -1,0 +1,220 @@
+@use "vars";
+@use "header";
+@use "about";
+@use "projects";
+@use "activities";
+@use "offer";
+@use "partners";
+@use "news";
+@use "team";
+@use "contacts";
+@use "footer";
+
+body {
+  max-width: 1600px;
+  font-family: vars.$font-stack;
+}
+h1 {
+  font-family: vars.$font-stack;
+  font-size: 65px;
+  font-weight: 800;
+  font-style: italic;
+  margin: 0;
+  text-align: center;
+}
+h2 {
+  font-family: vars.$font-stack;
+  font-size: 42px;
+  font-weight: 400;
+  text-align: center;
+  margin: 0;
+}
+h3 {
+  font-family: vars.$font-stack;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 130%;
+  margin: 0;
+}
+h4 {
+  font-family: vars.$font-stack;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 120%;
+  margin: 0;
+}
+h5 {
+  font-size: 24px;
+  font-weight: 400;
+  margin: 0;
+  text-align: center;
+}
+.text32 {
+  font-family: vars.$font-stack;
+  font-size: 32px;
+  font-weight: 400;
+  line-height: 130%;
+}
+
+.text30 {
+  font-family: vars.$font-stack;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 130%;
+}
+.text20 {
+  font-family: vars.$font-stack;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 150%;
+}
+.text18 {
+  font-family: vars.$font-stack;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 150%;
+}
+.text12 {
+  font-family: vars.$font-stack;
+  font-size: 12;
+  font-weight: 400;
+  line-height: 150%;
+}
+.text10 {
+  font-family: vars.$font-stack;
+  font-size: 10;
+  font-weight: 400;
+  line-height: 120%;
+}
+.btn--blue {
+  min-width: 350px;
+  padding: 15px 64px;
+  background-color: vars.$mainblue;
+  border: solid 0px;
+  border-radius: 30px;
+  color: white;
+  font-family: vars.$font-stack;
+  font-size: 24px;
+  text-align: center;
+  cursor: pointer;
+}
+.btn--blue:hover {
+  background-color: vars.$accent-blue;
+}
+.btn--yellow {
+  min-width: 350px;
+  padding: 15px 64px;
+  background-color: vars.$main-yellow;
+  border: solid 0px;
+  border-radius: 30px;
+  color: black;
+  font-family: vars.$font-stack;
+  font-size: 24px;
+  text-align: center;
+  cursor: pointer;
+}
+.btn--yellow:hover {
+  background-color: vars.$accent-yellow;
+}
+.btn--empty {
+  min-width: 350px;
+  padding: 15px 64px;
+  background-color: transparent;
+  border: solid 1px vars.$mainblue;
+  border-radius: 30px;
+  color: black;
+  font-family: vars.$font-stack;
+  font-size: 24px;
+  text-align: center;
+  cursor: pointer;
+}
+.btn--empty:hover {
+  color: vars.$mainblue;
+}
+.btn--empty--18px {
+  min-width: 350px;
+  padding: 15px 64px;
+  background-color: transparent;
+  border: solid 1px vars.$mainblue;
+  border-radius: 30px;
+  color: black;
+  font-family: vars.$font-stack;
+  font-size: 18px;
+  text-align: center;
+  cursor: pointer;
+}
+.btn--empty--18px:hover {
+  color: vars.$mainblue;
+}
+.container__btn {
+  display: flex;
+
+  width: 710px;
+  padding-top: 15px;
+  justify-content: space-between;
+  justify-self: center;
+}
+
+.left {
+  text-align: left;
+}
+.center {
+  text-align: center;
+}
+.blue {
+  color: vars.$mainblue;
+}
+.grey {
+  color: #333333;
+}
+.margin0 {
+  margin: 0;
+}
+svg:hover {
+  stroke: #1a7df0;
+}
+svg {
+  stroke: black;
+}
+.gradient {
+  &__blue {
+    position: absolute;
+    height: 300px;
+    width: 300px;
+    top: 600px;
+    left: 0;
+    background-color: vars.$mainblue;
+    filter: blur(200px);
+    z-index: -10;
+  }
+  &__yellow--1 {
+    position: absolute;
+    height: 300px;
+    width: 300px;
+    top: 2400px;
+    left: 0;
+    background-color: vars.$main-yellow;
+    filter: blur(200px);
+    z-index: -10;
+  }
+  &__yellow--2 {
+    position: absolute;
+    height: 300px;
+    width: 300px;
+    top: 4000px;
+    left: 0;
+    background-color: vars.$main-yellow;
+    filter: blur(200px);
+    z-index: -10;
+  }
+  &__yellow {
+    position: absolute;
+    height: 300px;
+    width: 300px;
+    top: 100px;
+    left: 1200px;
+    background-color: vars.$main-yellow;
+    filter: blur(200px);
+    z-index: -10;
+  }
+}

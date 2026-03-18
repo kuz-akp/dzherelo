@@ -1,0 +1,35 @@
+@use "vars";
+.offer {
+  padding: 0 80px;
+  margin-top: 0;
+  margin-bottom: 100px;
+  &__container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 20px;
+    &--blue {
+      background-color: vars.$mainblue;
+      color: white;
+      border: solid 0x;
+      border-radius: 30px;
+      padding: 56px;
+    }
+    &--yellow {
+      background-color: vars.$main-yellow;
+      color: black;
+      border: solid 0x;
+      border-radius: 30px;
+      padding: 56px;
+    }
+  }
+}
+ul.offer__list {
+  list-style-image: url(../img/group-3.png);
+}
+li.offer__line {
+  margin-bottom: 1em;
+}
+h4.padding {
+  padding-top: 65px;
+  padding-bottom: 22px;
+}

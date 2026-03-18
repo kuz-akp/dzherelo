@@ -1,0 +1,52 @@
+@use "vars";
+.about {
+  &__container {
+    padding: 0 80px;
+    justify-self: center;
+    align-items: center;
+    display: grid;
+    grid-template-columns: 710px 700px;
+    column-gap: 20px;
+  }
+}
+
+.mission {
+  display: grid;
+  grid-template-columns: 710px 345px 345px;
+  grid-template-rows: 2fr;
+  grid-gap: 20px;
+  column-gap: 20px;
+  padding-top: 100px;
+  padding-bottom: 100px;
+  justify-self: center;
+  &__text {
+    grid-row-start: 1;
+    grid-row-end: 3;
+    background-color: vars.$mainblue;
+    color: white;
+    border: solid 0x;
+    border-radius: 30px;
+    padding: 56px;
+  }
+
+  &__photo--1 {
+    grid-column-start: 2;
+    grid-column-end: 4;
+  }
+}
+.numbers {
+  display: grid;
+  grid-template-columns: 244px 244px 366px;
+  grid-template-rows: 1fr 1fr 1fr;
+  column-gap: 150px;
+  row-gap: 50px;
+  padding-top: 60px;
+  padding-bottom: 60px;
+  justify-self: center;
+}
+ul.mission__list {
+  list-style-image: url(../img/group-3.png);
+}
+li.mission__line {
+  margin-bottom: 1em;
+}

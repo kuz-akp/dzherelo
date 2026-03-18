@@ -1,0 +1,34 @@
+@use "vars";
+
+.contacts {
+  width: 100%;
+  padding-top: 50px;
+  margin-bottom: 60px;
+  background-color: vars.$mainblue;
+  color: white;
+  &__container {
+    padding: 30px 80px 60px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  &__mail {
+    display: flex;
+    width: 60%;
+    place-content: space-between;
+  }
+  nav.left {
+    justify-self: left;
+  }
+  svg {
+    stroke: vars.$main-yellow;
+  }
+  svg:hover {
+    stroke: white;
+  }
+}
+a.padding {
+  padding-left: 0;
+  padding-right: 18px;
+  padding-top: 0;
+  padding-bottom: 21px;
+}

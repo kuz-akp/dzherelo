@@ -1,0 +1,115 @@
+@use "vars";
+.projects {
+  padding: 50px 100px 80px;
+  &__container {
+    justify-self: center;
+    display: flex;
+    flex-wrap: wrap;
+    place-content: space-around;
+    gap: 5px;
+
+    &__child {
+      position: relative;
+      width: 345px;
+      display: flex;
+      flex-wrap: wrap;
+      align-content: space-around;
+      gap: 15px;
+    }
+    &__child--1 {
+      position: relative;
+      width: 345px;
+      display: flex;
+      flex-wrap: wrap;
+    }
+  }
+  &__bg--yellow {
+    max-width: 345px;
+    height: 200px;
+    display: flex;
+    flex-wrap: wrap;
+    word-wrap: break-word;
+    background-color: vars.$main-yellow;
+    border: solid 0px;
+    border-radius: 30px;
+  }
+  &__bg--blue {
+    width: 345px;
+    height: 200px;
+    display: flex;
+    flex-wrap: wrap;
+
+    background-color: vars.$mainblue;
+    border: solid 0px;
+    border-radius: 30px;
+  }
+
+  &__link--1 {
+    color: white;
+    text-decoration: none;
+    position: absolute;
+    top: 230px;
+    left: 15px;
+    padding: 0;
+    margin: 0;
+    &:hover {
+      color: vars.$accent-blue;
+    }
+  }
+  &__link--2 {
+    color: white;
+    text-decoration: none;
+    position: absolute;
+    top: 480px;
+    left: 15px;
+    padding: 0;
+    margin: 0;
+    &:hover {
+      color: vars.$accent-blue;
+    }
+  }
+  &__link--3 {
+    color: black;
+    text-decoration: none;
+    position: relative;
+    top: 130px;
+    left: 15px;
+    &:hover {
+      color: vars.$accent-blue;
+    }
+  }
+  &__link--4 {
+    color: white;
+    text-decoration: none;
+    position: absolute;
+    top: 250px;
+    left: 15px;
+    padding: 0;
+    margin: 0;
+    &:hover {
+      color: vars.$accent-blue;
+    }
+  }
+  &__link--5 {
+    color: white;
+    text-decoration: none;
+    position: relative;
+    top: 150px;
+    left: 15px;
+    &:hover {
+      color: vars.$accent-blue;
+    }
+  }
+  &__link--6 {
+    color: white;
+    text-decoration: none;
+    position: absolute;
+    top: 460px;
+    left: 15px;
+    padding-right: 20px;
+    margin: 0;
+    &:hover {
+      color: vars.$accent-blue;
+    }
+  }
+}

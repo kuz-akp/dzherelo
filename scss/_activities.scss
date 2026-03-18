@@ -1,0 +1,34 @@
+@use "vars";
+.activities {
+  padding: 0 82px;
+  &__container {
+    display: grid;
+    grid-template-columns: 710px 710px;
+    grid-template-rows: 1fr;
+    gap: 10px;
+    justify-self: center;
+    margin: 0;
+    padding-bottom: 100px;
+  }
+  &__list {
+    list-style-image: url(../img/group-4.png);
+    line-height: 150%;
+  }
+  &__link {
+    text-decoration: underline;
+    text-align: left;
+    vertical-align: -25px;
+    padding: 0;
+  }
+  &__link--2 {
+    text-decoration: underline;
+    text-align: left;
+    padding: 0;
+  }
+}
+p.text12 {
+  font-size: 12px;
+}
+a.text12 {
+  font-size: 12px;
+}
